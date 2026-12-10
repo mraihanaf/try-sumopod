@@ -8,3 +8,5 @@ Small experiments with [SumoPod](https://sumopod.com) services:
 | [`managed-payments/`](./managed-payments) | fashion store that takes QRIS payments through the SumoPod Payments API | TanStack Start/Router, React 19, Convex, Tailwind CSS 4 |
 
 ---
+
+ -Rai
